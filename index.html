@@ -27,6 +27,10 @@
         <button type="button" data-filter="active">ยังไม่เสร็จ</button>
         <button type="button" data-filter="completed">เสร็จแล้ว</button>
       </div>
+      <div class="task-search">
+        <label for="task-search-input">ค้นหางาน</label>
+        <input id="task-search-input" type="search" placeholder="พิมพ์ชื่อหรือคำบางส่วนของงาน">
+      </div><input id="task-due-date" type="date" aria-label="วันกำหนดส่ง (ไม่บังคับ)">
       <form id="task-form">
         <label for="task-input">เพิ่มงานใหม่</label>
         <div class="task-form-row">
@@ -55,6 +59,7 @@
           </label>
         </li>
       </ul>
+      <p id="empty-state" hidden></p>
       <button id="clear-completed" type="button">
         ลบงานที่เสร็จแล้ว
       </button>

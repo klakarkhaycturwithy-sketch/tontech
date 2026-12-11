@@ -239,3 +239,128 @@ li {
 #clear-completed:hover {
   background-color: #ffe8e8;
 }
+
+/* ช่องค้นหารายการงาน */
+.task-search {
+  margin: 16px 0;
+}
+
+.task-search label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+#task-search-input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font: inherit;
+}
+
+/* ข้อความเมื่อไม่มีรายการให้แสดง */
+#empty-state {
+  margin: 16px 0;
+  padding: 14px;
+  border-radius: 8px;
+  color: #5d687b;
+  background-color: #f3f6fb;
+  text-align: center;
+}
+
+#empty-state[hidden] {
+  display: none;
+}
+
+/* ปุ่มแก้ไขงาน */
+.edit-task-button {
+  padding: 6px 10px;
+  border: 1px solid #b8c9eb;
+  border-radius: 6px;
+  color: #2457c5;
+  background-color: #f4f7ff;
+  font: inherit;
+  cursor: pointer;
+}
+
+.edit-task-button:hover {
+  background-color: #e7efff;
+}
+
+/* ช่องเลือกวันกำหนดส่ง */
+#task-due-date {
+  padding: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font: inherit;
+}
+
+/* ข้อความวันกำหนดส่งในรายการ */
+.task-due-date {
+  color: #5d687b;
+  font-size: 13px;
+}
+
+/* จัดช่องเพิ่มงานให้ยืดหยุ่น */
+.task-form-row {
+  flex-wrap: wrap;
+}
+
+#task-input {
+  flex: 1 1 220px;
+}
+
+#task-due-date {
+  flex: 1 1 160px;
+}
+
+/* ปรับเลย์เอาต์สำหรับมือถือและหน้าจอแคบ */
+@media (max-width: 560px) {
+  body {
+    padding: 16px 10px;
+  }
+
+  header h1 {
+    font-size: 24px;
+    line-height: 1.3;
+  }
+
+  section {
+    padding: 16px;
+  }
+
+  .task-form-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+
+  #task-input {
+    grid-column: 1 / -1;
+    width: 100%;
+  }
+
+  #task-due-date,
+  #task-form button {
+    width: 100%;
+    min-width: 0;
+  }
+
+  #task-list li {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  #task-list label {
+    flex: 1 0 100%;
+  }
+
+  .task-due-date {
+    margin-left: 28px;
+  }
+
+  .edit-task-button,
+  .delete-task-button {
+    padding: 8px 12px;
+  }
+}
