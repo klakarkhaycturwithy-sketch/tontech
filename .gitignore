@@ -1,0 +1,25 @@
+# Local IDE workspace files
+*.code-workspace
+
+# Backups & soft-deleted files (.storage container & legacy root paths)
+.storage/.backups/
+.storage/_to_delete/
+.backups/
+_to_delete/
+
+# Secrets & environment variables (HARD RULE 6)
+.env
+.env.*
+!.env.example
+
+# Dependencies & build outputs
+node_modules/
+dist/
+build/
+
+# OS & logs
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+

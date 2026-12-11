@@ -1,0 +1,241 @@
+/* ตั้งค่าพื้นฐานของทั้งหน้า */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 32px 16px;
+  font-family: Arial, sans-serif;
+  color: #243047;
+  background-color: #f3f6fb;
+}
+
+/* จำกัดความกว้างและจัดเนื้อหาให้อยู่ตรงกลาง */
+header,
+main {
+  width: 100%;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+/* ส่วนหัวของหน้า */
+header {
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+header h1 {
+  margin-bottom: 8px;
+  color: #2457c5;
+}
+
+header p {
+  margin-top: 0;
+  color: #5d687b;
+}
+
+/* กล่องเนื้อหาแต่ละส่วน */
+section {
+  margin-bottom: 16px;
+  padding: 20px;
+  border: 1px solid #dce3ee;
+  border-radius: 12px;
+  background-color: #ffffff;
+  box-shadow: 0 4px 12px rgba(36, 48, 71, 0.06);
+}
+
+section h2 {
+  margin-top: 0;
+  color: #2457c5;
+}
+
+/* ระยะห่างและสีของรายการฝึก */
+ul {
+  margin-bottom: 0;
+  padding-left: 24px;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+/* ปรับระยะห่างเมื่อเปิดบนหน้าจอขนาดเล็ก */
+@media (max-width: 480px) {
+  body {
+    padding: 20px 12px;
+  }
+
+  section {
+    padding: 16px;
+  }
+
+  header h1 {
+    font-size: 26px;
+  }
+}
+
+/* จัดระยะห่างและเอาจุดหน้ารายการออก */
+#task-list {
+  padding: 0;
+  list-style: none;
+}
+
+#task-list li {
+  margin-bottom: 12px;
+}
+
+/* ทำให้ทั้งข้อความและช่องติ๊กกดได้ */
+#task-list label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+/* ปรับสีและขนาดช่องติ๊ก */
+#task-list input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #2457c5;
+  cursor: pointer;
+}
+
+/* เน้นข้อความความคืบหน้า */
+#progress {
+  margin-top: 20px;
+  padding: 12px;
+  border-radius: 8px;
+  color: #2457c5;
+  background-color: #edf3ff;
+  font-weight: bold;
+}
+
+/* ช่องเพิ่มงาน */
+#task-form {
+  margin: 20px 0;
+}
+
+#task-form>label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+.task-form-row {
+  display: flex;
+  gap: 8px;
+}
+
+#task-input {
+  flex: 1;
+  min-width: 0;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font: inherit;
+}
+
+#task-form button {
+  padding: 10px 16px;
+  border: 0;
+  border-radius: 8px;
+  color: white;
+  background-color: #2457c5;
+  font: inherit;
+  cursor: pointer;
+}
+
+#task-form button:hover {
+  background-color: #1947a8;
+}
+
+/* จัดงานและปุ่มลบให้อยู่คนละฝั่ง */
+#task-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+/* ให้ชื่อของงานขยายกินพื้นที่ที่เหลือ */
+#task-list label {
+  flex: 1;
+}
+
+/* รูปแบบปุ่มลบ */
+.delete-task-button {
+  padding: 6px 10px;
+  border: 1px solid #e3b5b5;
+  border-radius: 6px;
+  color: #a83232;
+  background-color: #fff7f7;
+  font: inherit;
+  cursor: pointer;
+}
+
+.delete-task-button:hover {
+  background-color: #ffe8e8;
+}
+
+/* รางของแถบความคืบหน้า */
+#progress-track {
+  width: 100%;
+  height: 12px;
+  overflow: hidden;
+  border-radius: 999px;
+  background-color: #e5eaf2;
+}
+
+/* ส่วนที่แสดงความคืบหน้า */
+#progress-bar {
+  width: 0%;
+  height: 100%;
+  border-radius: inherit;
+  background-color: #2457c5;
+  transition: width 0.25s ease;
+}
+
+/* ทำเครื่องหมายชื่อของงานที่ติ๊กเสร็จแล้ว */
+#task-list input[type="checkbox"]:checked+span {
+  color: #7b8493;
+  text-decoration: line-through;
+}
+
+/* จัดกลุ่มปุ่มกรอง */
+.task-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 16px 0;
+}
+
+.task-filters button {
+  padding: 8px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  color: #243047;
+  background-color: #ffffff;
+  font: inherit;
+  cursor: pointer;
+}
+
+.task-filters button:hover {
+  background-color: #edf3ff;
+}
+
+/* ปุ่มลบงานที่เสร็จแล้ว */
+#clear-completed {
+  margin-top: 8px;
+  padding: 9px 12px;
+  border: 1px solid #e3b5b5;
+  border-radius: 8px;
+  color: #a83232;
+  background-color: #fff7f7;
+  font: inherit;
+  cursor: pointer;
+}
+
+#clear-completed:hover {
+  background-color: #ffe8e8;
+}

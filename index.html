@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>บันทึกการเรียนโค้ดของฉัน</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <h1>บันทึกการเรียนโค้ดของฉัน</h1>
+    <p>ค่อย ๆ ฝึก ทำทีละอย่าง และบันทึกความคืบหน้า</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>เป้าหมายของฉัน</h2>
+      <p>สร้างนิสัยฝึกเขียนโค้ดและทำโปรเจกต์ให้เสร็จ</p>
+    </section>
+
+    <section>
+      <h2>งานที่อยากฝึก</h2>
+      <div class="task-filters" aria-label="กรองรายการงาน">
+        <button type="button" data-filter="all">ทั้งหมด</button>
+        <button type="button" data-filter="active">ยังไม่เสร็จ</button>
+        <button type="button" data-filter="completed">เสร็จแล้ว</button>
+      </div>
+      <form id="task-form">
+        <label for="task-input">เพิ่มงานใหม่</label>
+        <div class="task-form-row">
+          <input id="task-input" type="text" placeholder="เช่น ฝึกเขียนฟังก์ชัน JavaScript" maxlength="80" required>
+          <button type="submit">เพิ่มงาน</button>
+        </div>
+      </form>
+
+      <ul id="task-list">
+        <li>
+          <label>
+            <input type="checkbox" data-task="ทบทวน JavaScript">
+            ทบทวน JavaScript
+          </label>
+        </li>
+        <li>
+          <label>
+            <input type="checkbox" data-task="ฝึกใช้ Git และ GitHub">
+            ฝึกใช้ Git และ GitHub
+          </label>
+        </li>
+        <li>
+          <label>
+            <input type="checkbox" data-task="ปรับเว็บให้ใช้งานบนมือถือได้">
+            ปรับเว็บให้ใช้งานบนมือถือได้
+          </label>
+        </li>
+      </ul>
+      <button id="clear-completed" type="button">
+        ลบงานที่เสร็จแล้ว
+      </button>
+
+      <p id="progress">ทำเสร็จแล้ว 0 จาก 3 งาน</p>
+      <div id="progress-track" role="progressbar" aria-label="ความคืบหน้าของงาน" aria-valuemin="0" aria-valuemax="100"
+        aria-valuenow="0">
+        <div id="progress-bar"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
